@@ -42,7 +42,7 @@
   "employee": [
     { "@type": "Person", "name": "April Pengelly", "jobTitle": "Owner and stylist" },
     { "@type": "Person", "name": "Hayley Bautell", "jobTitle": "Stylist" },
-    { "@type": "Person", "name": "Cheyenne Tanner", "jobTitle": "Massage therapist" }
+    { "@type": "Person", "name": "Cheyenne Tanner", "jobTitle": "Massage therapist", "knowsAbout": ["Neuromuscular Therapy", "Myofascial Release", "Sports Massage", "Deep Tissue Massage", "Reiki"] }
   ],
   "sameAs": ["https://www.facebook.com/profile.php?id=61586577883358"],
   "potentialAction": {
@@ -227,7 +227,14 @@ section{scroll-margin-top:72px}
 .massage p{color:var(--graphite-dim);max-width:46ch;margin:0 0 14px}
 .massage .rate{font-size:18px;color:var(--graphite);margin:22px 0}
 .massage .rate strong{font-size:32px;color:var(--ink);font-variation-settings:var(--wide);margin-right:6px}
-.massage-photo{margin:0}
+.massage .bio{margin:0 0 28px;padding:20px 22px;border-left:3px solid var(--ink);background:var(--paper)}
+.massage .bio p{font-size:16px;margin:0 0 12px;max-width:none}
+.massage .bio .bio-head{font-weight:700;color:var(--ink);font-size:17px}
+.massage .bio .bio-pull{font-style:italic;font-size:19px;color:var(--graphite)}
+.massage .bio footer{font-weight:600;color:var(--taupe);font-size:15px}
+.massage-grid{align-items:start}
+.massage-photo{margin:0;position:sticky;top:96px}
+@media (max-width:860px){.massage-photo{position:static}}
 .massage-photo img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border:1px solid var(--paper-line)}
 .massage-photo figcaption{margin-top:10px;font-size:14px;color:var(--graphite-dim)}
 @media (max-width:860px){.massage-grid{grid-template-columns:1fr;gap:36px}}
@@ -472,7 +479,7 @@ form.signup label{display:block;font-weight:600;font-size:15px;margin-bottom:8px
           <div class="member-body">
             <h3>Cheyenne Tanner</h3>
             <p class="role">Massage therapist</p>
-            <p>Blueprint's skeletal and muscular architect. Cheyenne specializes in deep tissue massage.</p>
+            <p>Personalized massage combining neuromuscular therapy, myofascial release, and sports massage. Reiki certified.</p>
           </div>
         </article>
       </div>
@@ -486,6 +493,14 @@ form.signup label{display:block;font-weight:600;font-size:15px;margin-bottom:8px
         <p class="lede">With Cheyenne Tanner. She maps out a personalized session around your specific problems.</p>
         <p>These sessions aren't meant for relaxation, although some people do find deep pressure relaxing. The goal is to address the issue and correct it. If you've been putting off pain, this is your sign to start feeling better.</p>
         <p class="rate"><strong>$90</strong> for a 1-hour session</p>
+        <blockquote class="bio">
+          <p class="bio-head">Meet Cheyenne, in her own words</p>
+          <p>At the age of twelve, I asked my doctor for help with my hip pain, only to be dismissed and told to lose weight and take Motrin. That experience sparked a lifelong journey of learning to understand the body, exploring its intricate connections, and developing the ability to identify areas of muscular restriction and help restore mobility and balance.</p>
+          <p>Today, I combine a variety of modalities to create personalized massage experiences tailored to each individual. My approach incorporates Neuromuscular Therapy, Myofascial Release, Sports Massage, and more. I am also Reiki certified, allowing me to incorporate energy work into my practice.</p>
+          <p class="bio-pull">Your body knows what it needs. My hands are here to help you listen.</p>
+          <p>I look forward to being part of your wellness journey!</p>
+          <footer>Cheyenne Tanner</footer>
+        </blockquote>
         <a class="btn btn-ink" href="https://book.squareup.com/appointments/y822tu8pvoxt6f/location/LP72SN72PNQF9/services?buttonTextColor=ffffff&amp;color=000000&amp;locale=en&amp;referrer=so" target="_blank" rel="noopener">Book a massage</a>
       </div>
       <figure class="massage-photo">
